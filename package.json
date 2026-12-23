@@ -23,7 +23,7 @@
 		"d3": "^7.9.0",
 		"d3-dtree": "^2.4.1",
 		"framer-motion": "^13.1.0",
-		"html-react-parser": "^5.1.10",
+		"html-react-parser": "^6.1.13",
 		"ijaw-names": "^0.0.1",
 		"js-family-tree": "^1.1.1",
 		"lodash": "^4.17.21",
