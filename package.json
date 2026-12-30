@@ -29,7 +29,7 @@
 		"lodash": "^4.17.21",
 		"lucide-react": "^0.400.0",
 		"mongodb": "^7.10.0",
-		"mongoose": "^9.13.4",
+		"mongoose": "^9.13.5",
 		"next": "16.4.6",
 		"react": "19.2.8",
 		"react-dom": "19.2.8",
